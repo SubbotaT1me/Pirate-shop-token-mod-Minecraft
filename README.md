@@ -8,7 +8,7 @@ The animation plays in fullscreen (behind the chat and inventory) and is accompa
 
 ## ⚙️ Supported Versions
 You can find the source code for different versions in the project folders:
-* **Fabric**: 1.20.1 – 1.20.6, 1.21.1, 26.3
+* **Fabric**: 1.20.1 – 1.20.4, 1.21.1, 26.3
 * **NeoForge**: 1.21.1, 26.3, 26.4
 
 ## 🎮 How to Install
