@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "pstoken_mod",
+	"version": "${version}",
+	"name": "Pirate Shop Token Animation",
+	"description": "Adds a chance to get the Pirate Shop Token animation from Fortnite.",
+	"authors": [
+		"SubbotaT1me, Murzik(my cat)"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/pstoken_mod/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.subbotat1me.token.PirateShopTokenAnimation"
+		],
+		"client": [
+			"com.subbotat1me.token.PirateShopTokenAnimationClient"
+		],
+		"modmenu": [
+			"com.subbotat1me.token.ModMenuIntegration"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.15.11",
+		"minecraft": ">=1.20 <=1.20.4",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*",
+		"cloth-config": "*"
+	}
+}

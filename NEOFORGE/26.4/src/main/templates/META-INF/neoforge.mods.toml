@@ -1,0 +1,25 @@
+license="All Rights Reserved"
+
+[[mods]]
+modId="pstoken_mod"
+version="0.3+26.4_NeoForge"
+displayName="Pirate Shop Token Animation"
+authors="SubbotaT1me, Murzik(my cat)"
+description='''
+Adds a chance to get the Pirate Shop Token animation from Fortnite
+'''
+iconFile="assets/pstoken_mod/icon.png"
+
+[[dependencies.pstoken_mod]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.4-beta,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.pstoken_mod]]
+modId="minecraft"
+type="required"
+versionRange="[26.4]"
+ordering="NONE"
+side="CLIENT"

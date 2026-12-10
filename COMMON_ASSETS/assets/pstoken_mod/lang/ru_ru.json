@@ -1,0 +1,6 @@
+{
+  "pstoken_mod.configuration.title": "Pirate Shop Token Animation",
+  "pstoken_mod.configuration.general": "Основные настройки",
+  "pstoken_mod.configuration.chance": "Шанс выпадения",
+  "pstoken_mod.configuration.chance.tooltip": "Шанс получить анимацию (1 к X)."
+}
